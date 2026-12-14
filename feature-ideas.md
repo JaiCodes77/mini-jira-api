@@ -2,9 +2,9 @@
 
 ## Current state summary
 
-- **Entity:** One flat **bug** table; enums for **status** (`open`, `in_progress`, `closed`) and **priority** (`low`, `medium`, `high`).
-- **API:** Full CRUD on bugs; **list** supports **filtering** by status/priority, **search** `q` on title/description, **sorting** by `id`, `created_at`, `title`, `status`, `priority`, **asc/desc**.
-- **Not present:** Authentication, authorization, users, projects, pagination, rate limiting, webhooks, comments, attachments, audit log, or custom middleware beyond CORS.
+The running app is a multi-project issue tracker. It already has users and JWT auth, project roles, epics, sprints, labels, components, versions, issue types, story points, assignees, comments with @mentions, watchers, attachments, activity history, in-app notifications, pagination, and a seed script. `README.md` describes the current API.
+
+This backlog was written for an earlier bugs-only API, so several items below have since shipped. The README section "Not included (by design)" is the short set that is still absent: custom workflows, automation and webhooks, burndown and velocity, saved filters, full-text search, bulk edit, optimistic concurrency, Slack or GitHub sync, and Alembic migrations.
 
 ---
 
